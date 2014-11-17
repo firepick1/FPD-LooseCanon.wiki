@@ -4,7 +4,7 @@ within one year from date of purchase.
 
 ### In the event of breakage
 PLA is not indestructible, and we would like to know more about how breakage happens. To receive your free replacement part,
-send an email to <a href="mailto:sales@firepick.org">saies@firepick.org</a>:
+send an email to <a href="mailto:sales@firepick.org">sales@firepick.org</a>:
 
 1. Include A picture of the broken part to help us understand how the part broke
 1. Attach a copy of your original purchase request email
