@@ -1,6 +1,6 @@
 ### Top Plate Bracket
 
-* [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC01a%20Top%20Plate%20Bracket.stl)
+* [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC01b%20Top%20Plate%20Bracket.stl)
 
 <a href="images/3DLCPC01b-1.png"><img src="images/3DLCPC01b-1.png" height=200px></a>
 <a href="images/3DLCPC01b-4.png"><img src="images/3DLCPC01b-4.png" height=200px></a>
