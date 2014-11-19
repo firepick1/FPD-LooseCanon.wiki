@@ -3,6 +3,7 @@
 * [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC01a%20Top%20Plate.stl)
 
 <a href="images/3DLCPC01a.png"><img src="images/3DLCPC01a.png" height=200px></a>
+<a href="images/3DLCPC01a-assembled.png"><img src="images/3DLCPC01a-assembled.png" height=200px></a>
 
 ### Function
 Like manhole covers, this disk won't fall through the hole. Secured by four screws, the top plate disk can be
