@@ -22,4 +22,5 @@ For four brackets, you will need:
 #### See Also
 
 * [3DLCPC01a Top Plate](3DLCPC01a)
+* [3DLCPC03 Delta Motor Plate](3DLCPC03)
 
