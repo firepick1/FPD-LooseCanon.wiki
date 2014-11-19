@@ -1,6 +1,6 @@
 ### Motor Plate
 
-* [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC03%20Delta%20Motor%20Plate.stl)
+* [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC03%20Delta%20motor%20plate.stl)
 
 <a href="images/3DLCPC03.png"><img src="images/3DLCPC03.png" height=200px></a>
 
