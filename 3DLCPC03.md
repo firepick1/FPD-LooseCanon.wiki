@@ -5,7 +5,8 @@
 <a href="images/3DLCPC03.png"><img src="images/3DLCPC03.png" height=200px></a>
 
 ### Function
-Joins delta drive motors with delta pulleys.
+Joins delta drive motors with delta pulleys. Minimalist 3D design provides easy visual
+inspection of and access to motor assembly.
 
 #### @Requires
 * 3D printer with 190x190mm print area
