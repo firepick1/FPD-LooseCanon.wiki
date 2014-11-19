@@ -1,0 +1,17 @@
+### Motor Plate
+
+* [3D view](https://github.com/firepick1/FPD-LooseCanon/blob/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL/3DLCPC03%20Delta%20Motor%20Plate.stl)
+
+<a href="images/3DLCPC03.png"><img src="images/3DLCPC03.png" height=200px></a>
+
+### Function
+Joins delta drive motors with delta pulleys.
+
+#### @Requires
+* 3D printer with 190x190mm print area
+
+#### See Also
+
+* [3DLCPC01a Top Plate](3DLCPC01a)
+* [3DLCPC01b Top Plate Bracket](3DLCPC01b)
+
