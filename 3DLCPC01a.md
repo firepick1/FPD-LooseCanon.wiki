@@ -7,7 +7,7 @@
 
 ### Function
 Like manhole covers, this disk won't fall through the hole. Secured by four screws, the top plate disk can be
-easily removed for maintenance or inspection. Fastened in place by four screws, it's easy to rotate the disk
+easily removed for maintenance or inspection. With only four screws, it's easy to rotate the disk
 into any of four positions. 
 
 #### @Requires
