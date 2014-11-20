@@ -5,7 +5,7 @@
 <a href="images/3DLCPC03.png"><img src="images/3DLCPC03.png" height=200px></a>
 
 ### Function
-Joins delta drive motors with delta pulleys. Minimalist 3D design omits M8 holes in standard [PC03 motor plate](PC03) and provides easy visual
+Joins delta drive motors with delta pulleys. Minimalist 3D design omits M8 holes in standard [PC03 motor plate](https://github.com/firepick1/FPD-LooseCanon/wiki/PC03) and provides easy visual
 inspection of and access to motor assembly.
 
 #### @Requires
