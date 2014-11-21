@@ -23,4 +23,5 @@ For four brackets, you will need:
 
 * [3DLCPC01a Top Plate](3DLCPC01a)
 * [3DLCPC03 Delta Motor Plate](3DLCPC03)
+* [3DLC1009 Extrusion End Cap](3DLC1009)
 
