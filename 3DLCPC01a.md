@@ -19,4 +19,5 @@ into any of four positions.
 
 * [3DLCPC01b Top Plate Bracket](3DLCPC01b)
 * [3DLCPC03 Delta Motor Plate](3DLCPC03)
+* [3DLC1010 T-Handle](3DLC1010)
 
