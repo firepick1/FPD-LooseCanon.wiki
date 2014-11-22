@@ -28,9 +28,10 @@ Order of assembly matters:
 <a href="images/3DLCPC01b-assy3.JPG"><img src="images/3DLCPC01b-assy3.JPG" height=150px></a>
 
 1. Fasten top plate brackets to each other using M3x10mm screws
+1. Attach the extrusions loosely with M5x10mm screws attached to the side of the extrusion and M5x12mm screws attached to the top of the extrusion
 1. Fasten the corner brackets to the the extrusions, aligning and tightening each bracket in turn
-1. Fasten extrusions to the top plate brackets with M5x10mm screws attached to the side of the extrusion
-1. Fasten the top plate brackets to the top of the extrusion using M5x12mm screws
+1. Tighten the side brackets
+1. Tighten the top plate brackets
 
 #### See Also
 
