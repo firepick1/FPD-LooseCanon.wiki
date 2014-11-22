@@ -18,6 +18,19 @@ For four brackets, you will need:
 * M5 extrusion nuts (16)
 * M3x10mm screws (4)
 * M3 nuts (4)
+* [3DLC0051 Extrusion brackets](3DLC0051)
+
+#### Assembly
+Order of assembly matters:
+
+<a href="images/3DLCPC01b-assy1.jpg"><img src="images/3DLCPC01b-assy1.jpg" height=200px></a>
+<a href="images/3DLCPC01b-assy2.jpg"><img src="images/3DLCPC01b-assy2.jpg" height=200px></a>
+<a href="images/3DLCPC01b-assy3.jpg"><img src="images/3DLCPC01b-assy3.jpg" height=200px></a>
+
+1. Fasten top plate brackets to each other using M3x10mm screws
+1. Fasten the corner brackets to the the extrusions, aligning and tightening each bracket in turn
+1. Fasten extrusions to the top plate brackets with M5x10mm screws attached to the side of the extrusion
+1. Fasten the top plate brackets to the top of the extrusion using M5x12mm screws
 
 #### See Also
 
