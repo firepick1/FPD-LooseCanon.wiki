@@ -23,9 +23,9 @@ For four brackets, you will need:
 #### Assembly
 Order of assembly matters:
 
-<a href="images/3DLCPC01b-assy1.jpg"><img src="images/3DLCPC01b-assy1.jpg" height=200px></a>
-<a href="images/3DLCPC01b-assy2.JPG"><img src="images/3DLCPC01b-assy2.JPG" height=200px></a>
-<a href="images/3DLCPC01b-assy3.JPG"><img src="images/3DLCPC01b-assy3.JPG" height=200px></a>
+<a href="images/3DLCPC01b-assy1.jpg"><img src="images/3DLCPC01b-assy1.jpg" height=150px></a>
+<a href="images/3DLCPC01b-assy2.JPG"><img src="images/3DLCPC01b-assy2.JPG" height=150px></a>
+<a href="images/3DLCPC01b-assy3.JPG"><img src="images/3DLCPC01b-assy3.JPG" height=150px></a>
 
 1. Fasten top plate brackets to each other using M3x10mm screws
 1. Fasten the corner brackets to the the extrusions, aligning and tightening each bracket in turn
