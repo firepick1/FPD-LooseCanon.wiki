@@ -1,4 +1,4 @@
-The FirePi.img tar.gz file can be downloaded from here. Once downloaded it can be extracted into the directory of your choice. This can usually be done in linux by right clicking on the tar.gz file and selecting extract here. If that is not supported on your linux OS you may type `sudo tar xvzf FirePi.img.tar.gz` and that will extract it into your current directory.
+The FirePi.img tar.gz file can be downloaded from [here](https://drive.google.com/open?id=0Bxwx5FQhk4CvWGk5QzJ2QVZQbUE&authuser=1). Once downloaded it can be extracted into the directory of your choice. This can usually be done in linux by right clicking on the tar.gz file and selecting extract here. If that is not supported on your linux OS you may type `sudo tar xvzf FirePi.img.tar.gz` and that will extract it into your current directory.
 
 ### Flashing the FirePi.img on to your SD card
 There are two ways you can install FirePi.img onto your SD card:
