@@ -6,6 +6,7 @@ There are two ways you can install FirePi.img onto your SD card:
 1. Graphical Interface
 2. Command Line 
 
+As for standard Raspberry Pi, the user is **pi** and the password is **raspberry**. Please consider changing your password since your Raspberry Pi will be on your home network.
 For general use I would recommend the Graphical interface. If you are using Ubuntu there is already a graphical interface installed for this task. For the purposes of this tutorial, Ubuntu is used here. 
 
 ####Graphical
