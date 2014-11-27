@@ -7,9 +7,8 @@ chase all those pesky fasteners individually. Also, if you don't want
 to 3D-print your own Loose Canon parts (it takes days), you can buy them here. Just send
 an email to <a href="mailto:sales@firepick.org">sales@firepick.org</a>
 
-
-#### The Basics
-
+#### Basic Delta Drive
+To get FirePick Delta moving, you will need the following mechanical parts:
 
 * [[LCP0003]] ATC End Effector assembled with magnets(3), ball studs(6), RPiCam mount(1) (USD21.02)
 * [[LCP0005]] Effector rod pair assembly with catenary springs (USD6.75)
