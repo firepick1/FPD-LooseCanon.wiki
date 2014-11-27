@@ -15,5 +15,5 @@ In addition, this build attempts to eliminate the use of M8 hardware entirely fo
 
 ### See Also
 
-* [[Loose Canon A]]
+* [[LooseCanon A]]
 

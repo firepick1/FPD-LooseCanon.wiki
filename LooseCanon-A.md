@@ -14,5 +14,5 @@ FirePick LooseCanon A is the original FirePick Delta, characterized by:
 
 ### See Also
 
-* [[Loose Canon B]]
+* [[LooseCanon B]]
 
