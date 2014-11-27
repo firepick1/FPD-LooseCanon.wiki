@@ -1,4 +1,4 @@
-### FirePick Delta Classic M8/2D
+### FirePick Delta Classic M8/2D/RPi
 <a href="images/LooseCanon-A.jpg"><img src="images/LooseCanon-A.jpg" height=200px></a>
 
 FirePick LooseCanon A is the original FirePick Delta, characterized by:

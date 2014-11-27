@@ -1,4 +1,4 @@
-### LooseCanon All-3D
+### LooseCanon All-3D/RPi
 Derived from [[LooseCanon A]], LooseCanon B is focused on 3D printable parts. 
 Access to 2D laser cut parts is globally varied and sometimes expensive (e.g., Ponoko bamboo plates).
 There is therefore some need to have a fully 3D printable FirePick Delta that does not require 2D laser cut parts.
