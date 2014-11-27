@@ -13,3 +13,7 @@ In addition, this build attempts to eliminate the use of M8 hardware entirely fo
 * [Arduino Mega 2560 R3](http://www.robotdigg.com/product/123/Arduino-Mega-2560-R3)
 * [Plugable USB Hub](http://www.amazon.com/Plugable-Terminus-Technology-backwards-compatibility/dp/B003Z4G3I6/ref=sr_1_7?ie=UTF8&qid=1417107592&sr=8-7&keywords=plugable+usb)
 
+### See Also
+
+* [[Loose Canon A]]
+
