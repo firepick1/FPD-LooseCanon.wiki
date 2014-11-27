@@ -25,13 +25,3 @@ patterns:
 
 * [[LooseCanon A]]
 * [[LooseCanon B]]
-
-### Building FirePick <a href="https://github.com/firepick1/FirePick/wiki/.index">...</a>
-* [AFPD0001](AFPD0001) FirePick Delta Hacker-Developer Edition
-
-### [Navigate the Wiki](wiki/Index)
-The Wiki relies heavily on [part identifiers](http://www.firepick.org/parts/identifiers). This convention helps preserve the semantic structural integrity of the wiki but can lead to confusion about what each page is about. Use the [[.Index]] to browse the page titles.
- 
-### Contribute to FirePick
-We welcome your contribution of software/hardware designs. Collaborative and shared resources are stored here on GitHub or on [WikiMedia Commons](http://commons.wikimedia.org/wiki/Main_Page)
-
