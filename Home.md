@@ -2,20 +2,29 @@
 
 [[Danger! Read me now!]]
 ***
-### Welcome to the FirePick Delta wiki!
+### The Loose Canon Fit
+The Loose Canon repository is a fork of the [Main FirePick Delta Wiki](https://github.com/firepick-delta/firepick-delta/wiki).
+One of the things we discovered early on is that different 3D printers print out the same STLs differently. Nuts would not fit,
+overhangs collapsed, etc.
 
-Although It is quite easy today for a maker to create individual printed circuit boards (PCBs) with the help of services such as OSHPark, it is not so easy to assemble small batches (5-100) of PCBs.  Hand assembly is quite time consuming and production efficiencies of commercial PCB assembly services require a substantial cash commitment for small production runs (250 PCBs). Since makers are manufacturers themselves, it makes sense to look at ways of extending the manufacturing capabilities of makers by providing them with tools that reduce the costs of small batch PCB assembly. A major cost of PCB assembly is "pick and place," which is the process of picking up a surface mounted technology (SMT) component and placing it on a PCB. High-end PnP machines cost $75,000, used. What is needed is an affordable PnP machine for small batch assembly.
+The Loose Canon repository has parts that are designed to be printed with a slightly fatter bead and less than perfect bed adhesion.
 
-FirePick is a small-scale open kit for building your own SMD pick/place machine. The purpose of this site is to document affordable (~$500) FirePick builds with verified vendors, full bill of materials (BOM), estimated costs and detailed assembly instructions. Design considerations are also fully documented to support ongoing improvements. Who knows? Perhaps a future Firepick might solve the 52-card-pickup problem. 
+* [[Dimensions]]
 
-We hope you have fun making your own FirePick. Happy Making!
+### The Loose Canon Store
+This is also the home of [[The Loose Canon Store]], which can save you time and headache.
+Although FirePick Delta is open source, it can take time (days) and endless re-prints to
+print a working set of parts for assembly. [[The Loose Canon Store]] has assembled 
+3D components to simplify and expedite your build. Since FirePick Delta is open source,
+you will be able to replace or improve any of these pre-built assemblies as you see fit.
 
-Cheers,
-`Karl.at.firepick.org`
-`daytonpid.at.gmail.com`
-`njansen1.at.gmail.com`
-`admin.at.obnauticus.com`
+### The Loose Canon Builds
+We have at least two Loose Canon FirePick Delta machines undergoing constant revision. This
+allows us to do A/B comparisons for evaluating design improvements and analyzing extended wear
+patterns:
 
+* [[LooseCanon A]]
+* [[LooseCanon B]]
 
 ### Building FirePick <a href="https://github.com/firepick1/FirePick/wiki/.index">...</a>
 * [AFPD0001](AFPD0001) FirePick Delta Hacker-Developer Edition
