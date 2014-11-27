@@ -1,4 +1,6 @@
 ### FirePick Delta Classic M8/2D
+<a href="images/LooseCanon-A.jpg"><img src="images/LooseCanon-A.jpg" height=200px></a>
+
 FirePick LooseCanon A is currently the original FirePick Delta, characterized by:
 
 * Traxxas ball joints with carbon-fibre rods
