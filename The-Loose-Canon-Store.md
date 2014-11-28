@@ -10,14 +10,14 @@ an email to <a href="mailto:sales@firepick.org">sales@firepick.org</a>
 #### Basic Delta Drive
 To get FirePick Delta moving, you will need the following mechanical parts:
 
+* [3DLC0001 assembly (LCP0001)](3DLC0001) bearing block pair assembled with fasteners (USD12.22)
 * [[LCP0003]] ATC End Effector assembled with magnets(3), ball studs(6), RPiCam mount(1) (USD21.02)
 * [[LCP0005]] Effector rod pair assembly with catenary springs (USD6.75)
-* [[LCP0002]] Delta pulley (1), arms (2), ball studs(2), bearing mounts(2), limit interruptor(1)
+* TBD
 
 #### Accessories
 Stuff you'll probably want:
 
-* [3DLC0001 assembly (LCP0001)](3DLC0001) bearing block pair assembled with fasteners (USD12.22)
 * [3DLC0008P assembly (LCP0008P)](3DLC0008P) effector plate assembly (USD14.23)
 * [[3D0015]] EMC01 Plate (USD1.88)
 * [[3DLC0021]] EMC01 Card cage
