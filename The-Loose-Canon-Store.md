@@ -17,7 +17,8 @@ To get FirePick Delta moving, you will need the following mechanical parts:
 #### Accessories
 Stuff you'll probably want:
 
-* [3DLC0008P assembly (LCP0008P)]] effector plate assembly (USD14.23)
+* [3DLC0001 assembly (LCP0001)](3DLC0001) bearing block pair assembled with fasteners (USD12.22)
+* [3DLC0008P assembly (LCP0008P)](3DLC0008P) effector plate assembly (USD14.23)
 * [[3D0015]] EMC01 Plate (USD1.88)
 * [[3DLC0021]] EMC01 Card cage
 
