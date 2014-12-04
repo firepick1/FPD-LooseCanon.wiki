@@ -21,6 +21,7 @@ using [PushPlastic PLA](http://pushplastic.com/collections/pla-filament) 3mm fil
 and the [Fast Slic3R Profile](http://devel.lulzbot.com/TAZ/3.1/software/2014Q1/slic3r/config/fast_PLA_no-support_pt35noz_pt28layer/fast-PLA-pt35noz-pt28layer.ini).
 
 * **M5Hole** 5.3mm M5 screw hole
+* **M5Hex** 5.6mm hex wrench hole
 * **M5Nut** 8.5mm face-to-face diameter of M5 nut trap
 * **M5Trap** 4.5mm M5 nut trap height
 * **M3Nut** 5.8mm face-to-face diameter of M3 nut trap
