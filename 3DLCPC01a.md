@@ -12,8 +12,8 @@ easily removed for maintenance or inspection. With only four screws, it's easy t
 into any of four positions. 
 
 ### Manufacture
-The strongest top plate is 3D printable on large format (210x210mm bed) printers. A viable alternate is to use
-2D laser cutter to generate a two-disk "sandwich" equivalent.
+The strongest top plate is 3D printable on large format (210x210mm bed) printers. A viable alternate is to use a
+2D laser cutter to generate a two-disk "sandwich" equivalent from 3mm material (see Ponoko SVG link).
 
 Also available as 3DLCPC01a-3D from [[The Loose Canon Store]]
 
