@@ -27,3 +27,7 @@ It is possible to treat an insulative product with a dissipative spray such as L
 Note that Licron is wear-resistant and transparent, both of which are highly desirable.
 
 Alternatives to Licron do exist and may be worth exploring.
+
+The single disadvantage of dissipative coatings such as Licron is clarity. Licron coated clear acrylic looks like this:
+
+<a href="images/3DLCPC01a-FB-Licron.jpg"><img src="images/3DLCPC01a-FB-Licron.jpg" height=200px></a>
