@@ -7,6 +7,9 @@
 <a href="images/3DLCPC01a-assembled.png"><img src="images/3DLCPC01a-assembled.png" height=200px></a>
 
 ### Function
+The manhole cover top plate design was inspired by John Kha's Nabla Gold, who realized that the FPD top plate can 
+be 3D printed.
+
 Like manhole covers, this disk won't fall through the hole. Secured by four screws, the top plate disk can be
 easily removed for maintenance or inspection. With only four screws, it's easy to rotate the disk
 into any of four positions. 
