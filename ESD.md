@@ -20,8 +20,6 @@ For 3D printing, [dissipative ABS](http://pushplastic.com/collections/3dxnano-es
 
 It is possible to treat an insulative product with a dissipative spray such as Licron Crystal Spray. Such treatment is effective and quite possibly more economical for DIY than using a dissipative material. The following results were obtained with a single, thorough coat of Licron:
 
-<a href="images/Licron1.jpg"><img src="images/Licron1.jpg" height=200px></a>
-<a href="images/Licron2.jpg"><img src="images/Licron2.jpg" height=200px></a>
 <a href="images/LicronAcrylic.jpg"><img src="images/LicronAcrylic.jpg" height=200px></a>
 
 Note that Licron is wear-resistant and transparent, both of which are highly desirable.
@@ -31,3 +29,13 @@ Alternatives to Licron do exist and may be worth exploring.
 The single disadvantage of dissipative coatings such as Licron is clarity. Licron coated clear acrylic looks like this:
 
 <a href="images/3DLCPC01a-FB-Licron.jpg"><img src="images/3DLCPC01a-FB-Licron.jpg" height=200px></a>
+
+When Licron is sprayed on non-mirror finish surfaces (e.g., 3D non-plate surfaces), the ESD spray will collect in the 
+microscopic valleys and be sparse on the microscopic ridges. Since 3D printed surfaces are normally line-fill, you
+will encounter directional resistivity:
+
+<a href="images/Licron1.jpg"><img src="images/Licron1.jpg" height=200px></a>
+<a href="images/Licron2.jpg"><img src="images/Licron2.jpg" height=200px></a>
+
+If directional resistivity is a problem, simply add another coat or make the first one more thorough, using a
+cross-grain sweeping motion when spraying.
