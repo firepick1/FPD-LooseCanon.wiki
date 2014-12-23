@@ -6,7 +6,7 @@
 <a href="images/3DLCPC01a.png"><img src="images/3DLCPC01a.png" height=200px></a>
 <a href="images/3DLCPC01a-assembled.png"><img src="images/3DLCPC01a-assembled.png" height=200px></a>
 <a href="images/3DLCPC01a-anti-static-acrylic.jpg"><img src="images/3DLCPC01a-anti-static-acrylic.jpg" height=200px></a>
-<a href="images/3DLCPC01a-assembled.jpg"><img src="images/3DLCPC01a-assembled.jpg" height=200px></a>
+<a href="images/3DLCPC01a-assembled.JPG"><img src="images/3DLCPC01a-assembled.JPG" height=200px></a>
 
 ### Function
 The manhole cover top plate design was inspired by John Kha's Nabla Gold, who realized that the FPD top plate can 
