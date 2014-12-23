@@ -39,3 +39,7 @@ will encounter directional resistivity:
 
 If directional resistivity is a problem, simply add another coat or make the first one more thorough, using a
 cross-grain sweeping motion when spraying.
+
+### See Also
+
+* [3DLCPC01a Top Plate](3DLCPC01a)
