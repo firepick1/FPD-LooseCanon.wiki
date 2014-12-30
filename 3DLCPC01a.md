@@ -24,7 +24,7 @@ Other M3 holes can be used for cable ties (see picture for purple cable ties) to
 The strongest top plate is 3D printable on large format (210x210mm bed) printers. A viable alternate is to use a
 2D laser cutter to generate a two-disk "sandwich" equivalent from 3mm material (see Ponoko SVG link).
 
-Also available as 3DLCPC01a-3D from [[The Loose Canon Store]]
+[[The Loose Canon Store]] offers top-plate assembly kits.
 
 ### Assembly
 <a href="images/3DLCPC01a-assembled.JPG"><img src="images/3DLCPC01a-assembled.JPG" height=200px></a>
