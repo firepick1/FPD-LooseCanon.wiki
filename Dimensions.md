@@ -23,13 +23,17 @@ and the [Fast Slic3R Profile](http://devel.lulzbot.com/TAZ/3.1/software/2014Q1/s
 * **M5Hole** 5.3mm M5 screw hole
 * **M5Hex** 5.6mm hex wrench hole
 * **M5Nut** 8.5mm face-to-face diameter of M5 nut trap
+* **M5Thin** 2.7mm height of thin M5 nut
 * **M5Trap** 4.5mm M5 nut trap height
 * **M3Nut** 5.8mm face-to-face diameter of M3 nut trap
 * **M3NutNom** 5.5mm nominal face-to-face diameter of M3 nut 
 * **M3Hole** 3.2mm M3 screw hole
 * **M3Trap** 3.2mm M3 nut trap height
+* **M2HeadH** 2.1mm M2 socket head height
 * **M2Hole** 2.5mm M2 screw hole
+* **M2Nut** 4.2mm M2 face-to-face diameter of M2 nut trap
 * **WallThin** 1.2mm
 * **WallMedium** 1.5mm
+* **PartGap** 0.2mm mating distance between separate part faces
 
 
