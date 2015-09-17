@@ -13,6 +13,6 @@ grep '^#' *.md \
 | grep -v 'Manufacture' \
 | grep -v 'Include' \
 | sed -e 's/^[-0-9_A-Za-z!]*/1. [[&]]/' \
-| sed -e 's/:#*/ /' \
+| sed -e 's/.md:#*/ /' \
 | tee index.md
 
