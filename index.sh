@@ -12,6 +12,7 @@ grep '^#' *.md \
 | grep -v 'Assembly' \
 | grep -v 'Manufacture' \
 | grep -v 'Include' \
-| sed -e 's/^[-0-9_A-Za-z]*/1. [[&]]/' \
+| sed -e 's/^[-0-9_A-Za-z!]*/1. [[&]]/' \
+| sed -e 's/:#*/ /' \
 | tee index.md
 
