@@ -15,9 +15,11 @@
 1. [[3DLC1022]]  M3X Arm Bracket 
 1. [[3DLC1023]]  Standoff Arm Bracket (M3X)
 1. [[3DLC1025]]  M3X Latch
+1. [[3DLC1032]]  M5 Raspberry Pi Camera Mount 
 1. [[3DLC1034]]  M5 Angle Bracket
 1. [[3DLC1041]]  Z-Probe Bracket
 1. [[3DLC1043]]   FPD Angle Calibration Tool
+1. [[3DLC1044]]  Raspberry Pi 2 Model B M3X case
 1. [[3DLCPC01a]]  Top Plate Disk
 1. [[3DLCPC01b]]  Top Plate Bracket
 1. [[3DLCPC03]]  Motor Plate
