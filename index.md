@@ -1,6 +1,7 @@
 1. [[3D0051]]  3D-printed corner bracket for Misumi 20mm extrusions
 1. [[3DLC0012]]  Enclosure with Slot
 1. [[3DLC0012]]  Pre-customized STLs
+1. [[3DLC0051]]  3D-printed corner bracket for Misumi 20mm extrusions
 1. [[3DLC0230]]  Catenary Spring
 1. [[3DLC1005]]  3DLC1005 - Nema8 Tool Mount
 1. [[3DLC1006]]  15-gauge/5mm Vacuum Coupling
